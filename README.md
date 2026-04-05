@@ -15,9 +15,13 @@ This plugin intercepts `frontend.write()` on every terminal tab and:
 1. **Strips `\x1b[3J`** — prevents viewport jumping to the top of scrollback
 2. **Replaces `\x1b[2J` with `\x1b[H\x1b[J`** — clears the screen in-place (cursor home + erase below) instead of pushing content into scrollback, which eliminates the viewport jump and flicker
 
-## Install
+## Install (one-liner)
 
-### Build
+```bash
+curl -fsSL https://cdn.jsdelivr.net/gh/GodSpoon/tabby-scroll-fix@add-install-script/install.sh | bash
+```
+
+## Install (manual)
 
 ```bash
 cd tabby-scroll-fix
